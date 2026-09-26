@@ -232,6 +232,13 @@ For **private or workspace-only videos**, and to scan **your own library** (`inc
 
 > If private videos stop working, export fresh cookies — logging out of Loom invalidates them.
 
+### Cookie security and encryption
+
+- **Encrypted at rest**: `customCookies` is a secret input. Apify stores it encrypted and it is only decrypted inside your run.
+- **Never logged or returned**: cookie values are never written to the log (not even in debug mode), the dataset, or any stored file.
+- **Only sent to Loom**: cookies are used only for requests to loom.com. Video files are fetched with Loom's signed links, so your cookies are never passed to the Universal File Downloader.
+- **Revoke any time**: logging out of Loom in the browser you exported from ends that session.
+
 ---
 
 ## 📊 Sample Output Structure
