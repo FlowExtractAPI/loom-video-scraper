@@ -443,7 +443,7 @@ Returns a playable link in `video.download.cdn_url` (HLS `.m3u8` for most videos
 ## Support
 
 - 🌐 **Website**: [flowextractapi.com](https://flowextractapi.com)
-- 📧 **Email**: [flowextractapi@outlook.com](mailto:flowextractapi@outlook.com)
+- 📧 **Email**: [support@flowextractapi.com](mailto:support@flowextractapi.com)
 - 💬 **GitHub**: [FlowExtractAPI](https://github.com/FlowExtractAPI)
 - 💼 **LinkedIn**: [flowextract-api](https://www.linkedin.com/in/flowextract-api/)
 - 🐦 **X**: [@FlowExtractAPI](https://x.com/FlowExtractAPI)
